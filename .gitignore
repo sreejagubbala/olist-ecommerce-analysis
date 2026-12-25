@@ -1,0 +1,4 @@
+# Data files - do not commit (large, and the Kaggle license)
+data/
+*.csv
+*.zip
